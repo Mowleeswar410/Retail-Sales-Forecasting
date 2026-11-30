@@ -1,4 +1,4 @@
-# Retail Sales Forecasting & Demand Intelligence
+# Retail Sales Forecasting 
 
 ## 1. Project Introduction
 
