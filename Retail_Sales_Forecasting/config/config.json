@@ -1,0 +1,18 @@
+
+{
+    "project_name": "Retail Sales Forecasting & Demand Intelligence",
+
+    "datasets": {
+        "train": "### your_path ###",
+        "features": "### your_path ###",
+        "stores": "## your_path ##"
+    },
+
+    "columns": {
+        "target": "Weekly_Sales",
+        "date": "Date",
+        "store": "Store",
+        "department": "Dept",
+        "holiday": "IsHoliday"
+    }
+}
